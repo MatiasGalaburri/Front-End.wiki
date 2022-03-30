@@ -10,7 +10,7 @@ logré encontrar una estructura que me parece en lo personal un diseño que se a
 y creo que después de aplicar algunas ideas que tengo en mente, utilizando CSS podrá ser un diseño que
 pueda cumplir con mis expectativas y la del curso también.
 
-## Este es el Prototipo
+## Éste es el Prototipo
 ![](https://github.com/MatiasGalaburri/Front-End/blob/master/Wiki-img/Prototipo%20Porfolio.png)
 
 
