@@ -1,6 +1,6 @@
 # Bienvenido/a a la Wiki de Front-End de mi proyecto de Portfolio personal!
 
-## Instroducción
+## Introducción
 
 Luego de haber obtenido las habilidades digitales y las herramientas que necesitan los programadores,
 he usado la herramienta Figma para diseñar un prototipo de lo que sería mi versión de un Portfolio Web.
